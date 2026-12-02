@@ -4,7 +4,7 @@
 
 module code_lock_using_shift_register
 # (
-    parameter               width = 2;
+    parameter               width = 2,
     parameter [width - 1:0] code  = width' (2'b01)
 )
 (
@@ -65,11 +65,11 @@ module testbench;
 
     initial
     begin
-        rst <= 1'bx;
+        reset <= 1'bx;
         repeat (2) @ (posedge clock);
-        rst <= 1'b1;
+        reset <= 1'b1;
         repeat (2) @ (posedge clock);
-        rst <= 1'b0;
+        reset <= 1'b0;
     end
 
     //------------------------------------------------------------------------
@@ -82,7 +82,7 @@ module testbench;
 
         in <= 1'b0;
 
-        @ (negedge rst);
+        @ (negedge reset);
 
         repeat (100)
         begin

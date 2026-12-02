@@ -1,4 +1,4 @@
-# gtkwave::loadFile "dump.vcd"
+gtkwave::loadFile "dump.vcd"
 
 set all_signals [list]
 
