@@ -46,6 +46,11 @@ module testbench;
     code_lock_using_shift_register # (3, 3'b010)
     pulse_1_detector (.detected (pulse_1_detected), .*);
 
+    wire pulse_2_detected;
+
+    code_lock_using_shift_register # (4, 4'b0110)
+    pulse_2_detector (.detected (pulse_2_detected), .*);
+
     wire pulse_3_detected;
 
     code_lock_using_shift_register # (5, 5'b01110)

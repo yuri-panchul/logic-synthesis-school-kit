@@ -5,7 +5,9 @@ Then read a list of CMOS 4000 and other components in 20261201_cmos_4000_parts.c
 
 I want you to create the instructions to several breadboard projects that
 implement the circuits functionally equivalent to edge_detector,
-pulse_1_detector, pulse_2_detector and dot_dash_detected from the verilog file.
+pulse_1_detector, pulse_2_detector, pulse_3_detector and dot_dash_detected from the verilog file.
+
+Put all the generated files for this project in your local directory in a separate subdirectory.
 
 Use two buttons from the spreadsheet for reset and data in.
 A button example https://www.aliexpress.us/item/3256806475044826.html
