@@ -84,7 +84,7 @@ module testbench;
 
         @ (negedge reset);
 
-        repeat (100)
+        repeat (1000)
         begin
             @ (posedge clock);
             in <= $urandom ();
