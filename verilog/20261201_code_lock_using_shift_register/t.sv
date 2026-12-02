@@ -41,10 +41,15 @@ module testbench;
     code_lock_using_shift_register # (2, 2'b01)
     edge_detector (.detected (edge_detected), .*);
 
-    wire pulse_detected;
+    wire pulse_1_detected;
 
     code_lock_using_shift_register # (3, 3'b010)
-    pulse_detector (.detected (pulse_detected), .*);
+    pulse_1_detector (.detected (pulse_1_detected), .*);
+
+    wire pulse_3_detected;
+
+    code_lock_using_shift_register # (5, 5'b01110)
+    pulse_3_detector (.detected (pulse_3_detected), .*);
 
     wire dot_dash_detected;
 
