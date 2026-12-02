@@ -1,0 +1,5 @@
+
+iverilog -g2012 t.sv
+vvp a.out
+gtkwave --script gtkwave.tcl
+rm a.out
